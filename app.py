@@ -1,4 +1,4 @@
-?variant="standard" title="SPPU AI Early Warning System – Updated app.py" id="72519"}
+
 
 import streamlit as st
 import pandas as pd
