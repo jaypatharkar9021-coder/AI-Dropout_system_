@@ -1,4 +1,4 @@
-```python
+
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -810,4 +810,4 @@ elif page == "ℹ️ About System":
         "This project is developed for academic purposes "
         "as part of the TYBCA Field Project."
     )
-```
+
